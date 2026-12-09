@@ -420,3 +420,41 @@ ul li::marker{
   left: 230px;
   margin-top: 10px;
 }
+
+.section2{
+  margin-top: 120px;
+}
+
+.section2__choose-btn{
+  display: flex;
+  width: 103px;
+  height: 39px;
+  background: #F3F4F8;
+  border-radius: 55px;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  @include font($color:#202023,$font-family:"DM Sans Regular",$font-size:18px);
+}
+
+.section2__choose{
+  display: flex;
+  gap:16px;
+  width: 932px;
+  margin: 0 auto;
+  margin-top: 40px;
+}
+
+.section2__catalog{
+  display: grid;
+  grid-template-columns: 372px 372px 372px;
+  grid-template-rows: 464px 464px;
+  margin: 0 auto;
+  width: 1180px;
+  gap: 32px;
+  margin-top: 40px;
+}
+
+.section2__catalog-frame1{
+  background: linear-gradient(162.7deg, rgba(241, 242, 246, 0.05) -2.13%, #F6F7FB 85.44%);
+}
